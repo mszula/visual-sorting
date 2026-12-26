@@ -8,6 +8,10 @@
   const handleDx9Click = () => {
     trackEvent('external-link', { destination: 'dx9' });
   };
+
+  const handleDiscordClick = () => {
+    trackEvent('external-link', { destination: 'discord' });
+  };
 </script>
 
 <footer class="footer items-center p-4 bg-base-200">
@@ -24,6 +28,11 @@
         href="https://dx9.eu/"
         target="_blank"
         on:click={handleDx9Click}>dx9.eu</a
+      >, chat on <a
+        class="link"
+        href="https://discord.dx9.eu/"
+        target="_blank"
+        on:click={handleDiscordClick}>Discord</a
       >.
       <span class="text-xs opacity-30"
         >Version: {import.meta.env.VITE_GIT_COMMIT_REF}</span

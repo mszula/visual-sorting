@@ -63,6 +63,8 @@ Visual Sorting was created to explore and learn Svelte, a modern JavaScript fram
 
 If you have suggestions for how Visual Sorting could be improved, or want to report a bug, open an issue! We'd love all and any contributions. If you can, leave a star as well 🌟
 
+To ask a question or just talk about it, join the [Discord server](https://discord.dx9.eu/).
+
 ## 💻 Setup
 
 Built with ☕️ and ❤️ using Svelte, SvelteKit, Vite, Tailwind, and DaisyUI.
