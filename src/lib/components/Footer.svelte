@@ -4,6 +4,10 @@
   const handleGitHubClick = () => {
     trackEvent('external-link', { destination: 'github-profile' });
   };
+
+  const handleDx9Click = () => {
+    trackEvent('external-link', { destination: 'dx9' });
+  };
 </script>
 
 <footer class="footer items-center p-4 bg-base-200">
@@ -15,7 +19,12 @@
         target="_blank"
         on:click={handleGitHubClick}>mszula</a
       >
-      using Svelte.
+      using Svelte. More at <a
+        class="link"
+        href="https://dx9.eu/"
+        target="_blank"
+        on:click={handleDx9Click}>dx9.eu</a
+      >.
       <span class="text-xs opacity-30"
         >Version: {import.meta.env.VITE_GIT_COMMIT_REF}</span
       >
